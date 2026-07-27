@@ -19,6 +19,7 @@ RUN apt-get update \
       tar \
       gpg \
       libc6 \
+      libc6-dev \
       libgcc-s1 \
       libstdc++6 \
  && rm -rf /var/lib/apt/lists/*
